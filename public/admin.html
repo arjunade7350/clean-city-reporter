@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Admin Dashboard • Clean City Reporter</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="app.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+    <div class="bg-animation"></div>
+    <main class="admin-wrap">
+        <div class="admin-panel">
+            <div class="admin-bar">
+                <a href="/">← Public home</a>
+                <div class="admin-bar-actions">
+                    <span class="muted">Admin dashboard</span>
+                    <button id="logout" type="button">Sign out</button>
+                </div>
+            </div>
+
+            <section id="dashboard">
+                <h1>Report management</h1>
+                <p class="muted">Review incoming civic reports and update their status.</p>
+
+                <div class="stats-grid">
+                    <div class="stat-card">All reports<strong id="statTotal">0</strong></div>
+                    <div class="stat-card">Open<strong id="statOpen">0</strong></div>
+                    <div class="stat-card">Resolved<strong id="statResolved">0</strong></div>
+                </div>
+
+                <div class="filters">
+                    <input id="search" placeholder="Search ID, location, email">
+                    <select id="statusFilter">
+                        <option value="">All statuses</option>
+                        <option>Submitted</option>
+                        <option>Under Review</option>
+                        <option>In Progress</option>
+                        <option>Resolved</option>
+                    </select>
+                    <select id="problemFilter">
+                        <option value="">All types</option>
+                        <option>Garbage</option>
+                        <option>Road Damage</option>
+                        <option>Water Leakage</option>
+                        <option>Street Light</option>
+                        <option>Other</option>
+                    </select>
+                    <button id="refresh" type="button">Refresh</button>
+                </div>
+                <div id="reports" class="reports"></div>
+            </section>
+        </div>
+    </main>
+    <script src="admin.js"></script>
+</body>
+</html>

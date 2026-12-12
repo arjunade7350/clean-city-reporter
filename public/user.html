@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Dashboard • Clean City Reporter</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="app.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+    <div class="bg-animation"></div>
+    <header class="user-header">
+        <a class="logo user-logo" href="/">
+            <i class="fa-solid fa-recycle" aria-hidden="true"></i>
+            Clean City Reporter
+        </a>
+        <nav>
+            <a href="/#home">Home</a>
+            <a href="#my-reports">My Reports</a>
+        </nav>
+        <div class="header-account">
+            <span id="dashboardUserName" class="dashboard-user-name">Loading account…</span>
+            <button id="dashboardLogout" class="login-btn" type="button">Sign Out</button>
+        </div>
+    </header>
+
+    <main class="user-dashboard">
+        <section class="dashboard-welcome">
+            <div>
+                <p class="dashboard-eyebrow"><i class="fa-solid fa-user-shield" aria-hidden="true"></i> CITIZEN DASHBOARD</p>
+                <h1>Welcome, <span id="welcomeName">there</span></h1>
+                <p>Review your submitted issues and follow each one through resolution.</p>
+            </div>
+            <a class="primary dashboard-report-link" href="/?report=1#home" id="newReportLink">
+                <i class="fa-solid fa-camera" aria-hidden="true"></i> Report a Problem
+            </a>
+        </section>
+
+        <section class="dashboard-stats" aria-label="Your report totals">
+            <article class="dashboard-stat"><i class="fa-solid fa-file-lines" aria-hidden="true"></i><div><span>Total reports</span><strong id="totalCount">0</strong></div></article>
+            <article class="dashboard-stat"><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i><div><span>In progress</span><strong id="openCount">0</strong></div></article>
+            <article class="dashboard-stat"><i class="fa-solid fa-circle-check" aria-hidden="true"></i><div><span>Resolved</span><strong id="resolvedCount">0</strong></div></article>
+        </section>
+
+        <section id="my-reports" class="dashboard-reports-section">
+            <div class="dashboard-section-heading">
+                <div>
+                    <h2>My Reports</h2>
+                    <p>Your reports are private to your account.</p>
+                </div>
+                <div class="dashboard-report-actions">
+                    <input id="reportSearch" type="search" placeholder="Search your reports" aria-label="Search your reports">
+                    <button id="refreshReports" class="refresh-button" type="button"><i class="fa-solid fa-rotate" aria-hidden="true"></i> Refresh</button>
+                </div>
+            </div>
+            <p id="dashboardMessage" class="dashboard-message" role="status" aria-live="polite"></p>
+            <div id="dashboardReports" class="dashboard-report-list"></div>
+        </section>
+    </main>
+
+    <footer>
+        <h3>Clean City Reporter</h3>
+        <p>Building cleaner cities through citizen participation.</p>
+    </footer>
+    <script src="user.js"></script>
+</body>
+</html>

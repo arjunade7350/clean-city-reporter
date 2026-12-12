@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sign In • Clean City Reporter</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="app.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body class="auth-page">
+    <div class="bg-animation"></div>
+    <header class="auth-header">
+        <a class="logo auth-logo" href="/">
+            <i class="fa-solid fa-recycle" aria-hidden="true"></i>
+            Clean City Reporter
+        </a>
+        <a href="/" class="admin-link">Back to Home</a>
+    </header>
+
+    <main class="auth-main">
+        <section class="unified-auth-card">
+            <div class="auth-icon"><i class="fa-solid fa-user-shield" aria-hidden="true"></i></div>
+            <p class="auth-eyebrow">CLEAN CITY REPORTER</p>
+            <h1 id="authHeading">Sign in</h1>
+            <p class="auth-intro">Use your account to continue. We’ll open the correct dashboard for you.</p>
+
+            <form id="unifiedLoginForm" class="unified-auth-form">
+                <label for="loginEmail">Email</label>
+                <input id="loginEmail" type="email" autocomplete="username" maxlength="200" required>
+                <label for="loginPassword">Password</label>
+                <input id="loginPassword" type="password" autocomplete="current-password" required>
+                <button class="primary" type="submit"><i class="fa-solid fa-right-to-bracket" aria-hidden="true"></i> Sign In</button>
+                <p id="loginMessage" class="auth-message" role="status" aria-live="polite"></p>
+                <button class="auth-switch" id="showRegister" type="button">New citizen? Create an account</button>
+            </form>
+
+            <form id="unifiedRegisterForm" class="unified-auth-form" hidden>
+                <label for="registerName">Your Name</label>
+                <input id="registerName" type="text" autocomplete="name" minlength="2" maxlength="100" required>
+                <label for="registerEmail">Email</label>
+                <input id="registerEmail" type="email" autocomplete="email" maxlength="200" required>
+                <label for="registerPassword">Password <span>(at least 8 characters)</span></label>
+                <input id="registerPassword" type="password" autocomplete="new-password" minlength="8" maxlength="128" required>
+                <button class="primary" type="submit"><i class="fa-solid fa-user-plus" aria-hidden="true"></i> Create Citizen Account</button>
+                <p id="registerMessage" class="auth-message" role="status" aria-live="polite"></p>
+                <button class="auth-switch" id="showLogin" type="button">Already registered? Sign in</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="login.js"></script>
+</body>
+</html>

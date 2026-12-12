@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Clean City Reporter</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    >
+
+</head>
+
+<body>
+
+    <!-- =========================
+         BACKGROUND
+    ========================== -->
+
+    <div class="bg-animation"></div>
+
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-recycle" aria-hidden="true"></i>
+            Clean City Reporter
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#features">Features</a>
+            <a href="#how">How It Works</a>
+            <a href="#track-report">Track Report</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="header-account">
+            <a class="login-btn" id="accountBtn" href="/login.html">Login</a>
+            <button class="login-btn" id="logoutBtn" type="button" hidden>Sign Out</button>
+        </div>
+    </header>
+
+
+    <main>
+        <!-- =========================
+             HERO
+        ========================== -->
+
+        <section class="hero" id="home">
+            <div class="left">
+                <h1>
+                    Make Your City
+                    <span>Cleaner</span>
+                    Together.
+                </h1>
+
+                <p>
+                    Report garbage, road damage, water leakage, street light
+                    problems and other civic issues directly from your phone.
+                </p>
+
+                <div class="hero-buttons">
+                    <button class="primary" id="reportBtn" type="button">
+                        <i class="fa-solid fa-camera" aria-hidden="true"></i>
+                        Report Now
+                    </button>
+
+                    <button class="secondary" id="learnBtn" type="button">
+                        Learn More
+                    </button>
+                </div>
+            </div>
+
+            <div class="right">
+                <div class="glass-card">
+                    <div class="recycle">
+                        <i class="fa-solid fa-recycle" aria-hidden="true"></i>
+                    </div>
+
+                    <h2>Smart Clean City</h2>
+
+                    <p>
+                        Technology and citizens working together to create
+                        cleaner and better cities.
+                    </p>
+
+                    <div class="stats">
+                        <div>
+                            <h3 id="reportCount">0+</h3>
+                            <p>Reports</p>
+                        </div>
+
+                        <div>
+                            <h3>95%</h3>
+                            <p>Solved</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- =========================
+             FEATURES
+        ========================== -->
+
+        <section id="features" class="features">
+            <div class="card">
+                <i class="fa-solid fa-camera" aria-hidden="true"></i>
+                <h3>Easy Reporting</h3>
+                <p>
+                    Report civic problems quickly with photos and descriptions.
+                </p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                <h3>GPS Tracking</h3>
+                <p>
+                    Automatically capture the exact location of the problem.
+                </p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-robot" aria-hidden="true"></i>
+                <h3>AI Detection</h3>
+                <p>
+                    AI can help identify and categorize civic problems.
+                </p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+                <h3>Live Updates</h3>
+                <p>
+                    Stay updated about the progress of your complaint.
+                </p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-chart-line" aria-hidden="true"></i>
+                <h3>Analytics</h3>
+                <p>
+                    Analyze city problems and identify areas that need attention.
+                </p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-users" aria-hidden="true"></i>
+                <h3>Community</h3>
+                <p>
+                    Citizens working together for a cleaner city.
+                </p>
+            </div>
+        </section>
+
+
+        <!-- =========================
+             HOW IT WORKS
+        ========================== -->
+
+        <section id="how" class="day3-section">
+            <div class="day3-heading">
+                <h2>How It <span>Works</span></h2>
+                <p>
+                    Report a civic issue and track its progress easily.
+                </p>
+            </div>
+
+            <div class="my-reports">
+                <div class="card">
+                    <i class="fa-solid fa-camera" aria-hidden="true"></i>
+                    <h3>1. Report</h3>
+                    <p>
+                        Take a photo and submit the civic problem.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <i class="fa-solid fa-file-circle-check" aria-hidden="true"></i>
+                    <h3>2. Get Report ID</h3>
+                    <p>
+                        Every report receives a unique tracking ID.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                    <h3>3. Track</h3>
+                    <p>
+                        Enter your Report ID to check its status.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                    <h3>4. Resolve</h3>
+                    <p>
+                        Follow the progress until the issue is resolved.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- =========================
+             TRACK REPORT
+        ========================== -->
+
+        <section id="track-report" class="day3-section">
+            <div class="day3-heading">
+                <h2>Track Your <span>Report</span></h2>
+                <p>
+                    Enter your Report ID to check the current status.
+                </p>
+            </div>
+
+            <div class="track-box">
+                <form class="track-form" id="trackForm">
+                    <input
+                        type="text"
+                        id="trackReportId"
+                        placeholder="Example: CCR-20260903-4821"
+                        required
+                    >
+
+                    <button type="submit">
+                        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                        Track Report
+                    </button>
+                </form>
+
+                <div id="trackResult" class="track-empty" role="status">
+                    <i class="fa-solid fa-location-crosshairs" aria-hidden="true"></i>
+                    Enter a Report ID to see the report status.
+                </div>
+            </div>
+        </section>
+
+
+        <!-- =========================
+             MY REPORTS
+        ========================== -->
+
+        <section id="my-reports" class="day3-section">
+            <div class="day3-heading">
+                <h2>My <span>Reports</span></h2>
+                <p id="myReportsMessage">Sign in to see reports submitted from your account.</p>
+            </div>
+
+            <div id="myReportsList" class="my-reports"></div>
+        </section>
+    </main>
+
+
+    <!-- =========================
+         REPORT MODAL
+    ========================== -->
+
+    <div class="report-modal" id="reportModal">
+        <div class="report-box">
+            <button
+                class="close-btn"
+                id="closeReport"
+                type="button"
+                aria-label="Close report form"
+            >
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+            </button>
+
+            <div class="report-title">
+                <i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i>
+                <h2>Report a Civic Problem</h2>
+                <p>Help make your city cleaner and safer.</p>
+            </div>
+
+            <form id="reportForm">
+                <p id="signedInReporter" class="signed-in-reporter"></p>
+
+                <label for="problem">Problem Type</label>
+
+                <select id="problem" required>
+                    <option value="">Select Problem</option>
+                    <option value="Garbage">Garbage</option>
+                    <option value="Road Damage">Road Damage</option>
+                    <option value="Water Leakage">Water Leakage</option>
+                    <option value="Street Light">Street Light</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <label for="description">Description</label>
+
+                <textarea
+                    id="description"
+                    placeholder="Describe the problem..."
+                    required
+                ></textarea>
+
+                <label for="photo">Upload Photo</label>
+
+                <div class="upload-area">
+                    <i class="fa-solid fa-cloud-arrow-up" aria-hidden="true"></i>
+                    <p>Choose a photo of the problem</p>
+
+                    <input
+                        type="file"
+                        id="photo"
+                        accept="image/*"
+                    >
+
+                    <div id="imagePreview"></div>
+                </div>
+
+                <label for="location">Location</label>
+
+                <div class="location-box">
+                    <input type="text" id="location" placeholder="Enter location or use your current location" required>
+
+                    <button
+                        type="button"
+                        id="locationBtn"
+                        title="Use my current location"
+                        aria-label="Use my current location"
+                    >
+                        <i class="fa-solid fa-location-crosshairs" aria-hidden="true"></i>
+                    </button>
+                </div>
+
+                <p id="locationMessage" role="status" aria-live="polite"></p>
+
+                <p id="formMessage" role="status" aria-live="polite"></p>
+
+                <button type="submit" class="submit-report">
+                    <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                    Submit Report
+                </button>
+            </form>
+        </div>
+    </div>
+
+
+    <!-- =========================
+         SUCCESS MESSAGE
+    ========================== -->
+
+    <div class="success-message" id="successMessage" role="status">
+        <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+        <span>Report submitted successfully!</span>
+    </div>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer id="contact">
+        <h3>Clean City Reporter</h3>
+        <p>Building cleaner cities through citizen participation.</p>
+        <p style="margin-top: 10px; color: #aaa;">
+            Contact: nmcnagpur@gmail.com , 0712-2567035
+        </p>
+    </footer>
+
+
+    <script src="app.js"></script>
+
+</body>
+</html>
